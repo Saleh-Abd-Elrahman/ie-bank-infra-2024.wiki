@@ -40,6 +40,40 @@ The project assumes that the business requirements defined by the business analy
 
 ### Constraints
 
+The development of the upgraded Bank Account Management System is subject to several constraints that limit the design alternatives available to the development team. These constraints must be considered throughout the project to ensure that the solution meets business and technical requirements while complying with external factors.
+
+ - Standards (including hardware and software) Imposed on the Solution:
+The solution must comply with existing banking industry standards for data security, particularly regarding account information storage and transmission. Additionally, the project is constrained by the use of the existing PostgreSQL database, which limits database design flexibility and may require optimizations to align with current schema configurations.
+
+ - Schedule:
+The project is expected to follow a strict schedule, with milestones defined by the IT director and business analysts. The User Acceptance Testing (UAT) environment must be available and fully functional before the final production deployment, placing a hard deadline on development and testing phases. Any delays in the schedule may impact subsequent project activities, such as deployment and training.
+
+ - Budget:
+While the specific budget constraints are not provided, it is assumed that the project is working within a predefined financial framework that limits the scope of additional software licenses, third-party services, or external consultations. The project team must rely on the tools and technologies already available within the organization (e.g., Azure, GitHub, Flask, and SQLite).
+
+ - Preferred Software Programming Language(s):
+The existing system is developed using Python, specifically using the Flask framework for the backend API. This limits the flexibility of the development team to choose alternative languages or frameworks, as the updated components must integrate seamlessly with the existing infrastructure. Python must remain the primary language for new features, and any deviation would require extensive rework of the current system.
+
+ - Required Development Tools:
+Development must be conducted using the following tools as per company policy:
+
+ -- Git and GitHub for version control and collaboration,
+ -- Visual Studio Code as the primary Integrated Development Environment (IDE),
+ -- Azure for hosting, monitoring (Azure Application Insights), and deployment. Any deviation from these tools is not permitted, as they align with the organization’s established workflows.
+
+ - Handling of Security Requirements:
+Due to the sensitivity of financial data being handled (e.g., account information, user credentials, and account transactions), the system must comply with strict security protocols. This includes encryption of data in transit and at rest, secure authentication mechanisms, and adherence to privacy regulations such as GDPR (General Data Protection Regulation) and PCI DSS (Payment Card Industry Data Security Standard). These security requirements limit the design flexibility when it comes to data storage, transmission, and user access control.
+
+ - Potential Risks:
+Risks that could affect the project include:
+
+ -- Delays in the availability of key personnel, which could affect the project timeline.
+ -- Unexpected technological updates (e.g., deprecation of certain libraries or APIs used in Flask or SQLAlchemy) that may require the team to allocate additional time for compatibility updates.
+ -- Security vulnerabilities discovered in third-party libraries or tools used in the project could lead to delays for remediation.
+
+- Policy and Regulation:
+The software must adhere to all internal banking policies and external regulatory frameworks, particularly those related to cybersecurity, data protection, and financial operations. Regulatory compliance is critical, and failure to meet these obligations can result in significant legal and financial repercussions for the organization. This limits the development team’s ability to use certain tools or design alternatives that might compromise data security or violate regulations.
+
 ## General System Description
 ### System Context
 ### Infrastructure Architecture Design
