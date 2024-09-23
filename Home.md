@@ -57,9 +57,9 @@ The existing system is developed using Python, specifically using the Flask fram
  - Required Development Tools:
 Development must be conducted using the following tools as per company policy:
 
- -- Git and GitHub for version control and collaboration,
- -- Visual Studio Code as the primary Integrated Development Environment (IDE),
- -- Azure for hosting, monitoring (Azure Application Insights), and deployment. Any deviation from these tools is not permitted, as they align with the organization’s established workflows.
+ - - Git and GitHub for version control and collaboration,
+ - - Visual Studio Code as the primary Integrated Development Environment (IDE),
+ - - Azure for hosting, monitoring (Azure Application Insights), and deployment. Any deviation from these tools is not permitted, as they align with the organization’s established workflows.
 
  - Handling of Security Requirements:
 Due to the sensitivity of financial data being handled (e.g., account information, user credentials, and account transactions), the system must comply with strict security protocols. This includes encryption of data in transit and at rest, secure authentication mechanisms, and adherence to privacy regulations such as GDPR (General Data Protection Regulation) and PCI DSS (Payment Card Industry Data Security Standard). These security requirements limit the design flexibility when it comes to data storage, transmission, and user access control.
