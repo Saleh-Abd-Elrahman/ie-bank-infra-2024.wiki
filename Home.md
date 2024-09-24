@@ -76,6 +76,43 @@ The software must adhere to all internal banking policies and external regulator
 
 ## General System Description
 ### System Context
+
+The Bank Account Management System is a core component of a larger integrated banking platform at IE Bank Corp. It is not a standalone application but interacts with multiple components within the bank’s ecosystem, including the frontend web interface, backend API, and a PostgreSQL database. The system operates as an intermediary between users and the bank’s core data infrastructure, facilitating the management of account information, user interactions, and regulatory compliance.
+
+ - System Components and Functions:
+
+   - Frontend (IE Bank Website):
+The web interface allows users (account holders, bank staff, etc.) to interact with the bank’s account management system. It handles user input, such as account creation, updates, and deletion requests, and sends these requests to the backend API. It is also responsible for displaying account data to users, such as account details and recent transactions. The frontend is implemented using modern web technologies (e.g., HTML, CSS, JavaScript) and communicates with the backend via HTTP requests.
+
+   - Backend API (IE Bank API):
+The backend API is built using Flask (Python framework) and acts as the intermediary between the frontend and the database. It exposes several HTTP endpoints (e.g., /accounts, /accounts/[account_id]) to perform CRUD operations (Create, Read, Update, Delete) on bank account data. It handles user authentication, validation, and security checks before processing requests and interacting with the PostgreSQL database. This component is responsible for all business logic and data processing.
+
+   - Database (PostgreSQL):
+The PostgreSQL database stores all account-related information, including account IDs, user data, balances, and now, account country information. The backend API interfaces with the database to perform SQL queries that retrieve, insert, update, or delete account data. The database also enforces data integrity and supports auditing capabilities to ensure compliance with regulatory standards. It uses SQLAlchemy as the Object-Relational Mapping (ORM) tool for interacting with the database.
+
+ - Interfaces:
+
+   - Frontend to Backend (HTTP GET/POST/PUT/DELETE):
+The frontend communicates with the backend API through standard HTTP methods. It sends requests via RESTful APIs to manage account data:
+
+      - GET requests to retrieve account information,
+      - POST requests to create new accounts with the necessary data (including the new "Country" field),
+      - PUT requests to update existing accounts,
+      - DELETE requests to remove accounts.
+   - Backend to Database (SQL Queries):
+The backend API interacts with the PostgreSQL database using SQL queries. This interface is managed through SQLAlchemy, which translates Python-based operations into SQL commands. The backend sends read, write, update, and delete requests to the database based on user inputs or system requirements:
+
+      - db_read: Retrieves account data based on user requests (e.g., account balance or details).
+      - db_add: Inserts new account data into the database.
+      - db_update: Modifies existing account data (e.g., adding the "Country" field or updating account balances).
+      - db_delete: Removes an account based on a user's deletion request.
+
+ - Integration with External Systems:
+While the Bank Account Management System focuses primarily on internal operations, it may integrate with external monitoring and logging systems (e.g., Azure Application Insights). This ensures real-time monitoring of system health, performance metrics, and potential security issues. These external systems track the application’s performance and ensure that any issues are detected and resolved before they impact users.
+
+The system is designed to ensure smooth communication between all components, with strict security protocols at each interface to protect sensitive financial data. All components are designed to work together within the broader ecosystem of IE Bank Corp’s technology stack.
+
+
 ### Infrastructure Architecture Design
 ### Environments Design
 ### Release Strategy
