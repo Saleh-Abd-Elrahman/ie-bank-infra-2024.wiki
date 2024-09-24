@@ -57,9 +57,9 @@ The existing system is developed using Python, specifically using the Flask fram
  - Required Development Tools:
 Development must be conducted using the following tools as per company policy:
 
- - - Git and GitHub for version control and collaboration,
- - - Visual Studio Code as the primary Integrated Development Environment (IDE),
- - - Azure for hosting, monitoring (Azure Application Insights), and deployment. Any deviation from these tools is not permitted, as they align with the organization’s established workflows.
+   - Git and GitHub for version control and collaboration,
+   - Visual Studio Code as the primary Integrated Development Environment (IDE),
+   - Azure for hosting, monitoring (Azure Application Insights), and deployment. Any deviation from these tools is not permitted, as they align with the organization’s established workflows.
 
  - Handling of Security Requirements:
 Due to the sensitivity of financial data being handled (e.g., account information, user credentials, and account transactions), the system must comply with strict security protocols. This includes encryption of data in transit and at rest, secure authentication mechanisms, and adherence to privacy regulations such as GDPR (General Data Protection Regulation) and PCI DSS (Payment Card Industry Data Security Standard). These security requirements limit the design flexibility when it comes to data storage, transmission, and user access control.
@@ -67,9 +67,9 @@ Due to the sensitivity of financial data being handled (e.g., account informatio
  - Potential Risks:
 Risks that could affect the project include:
 
- -- Delays in the availability of key personnel, which could affect the project timeline.
- -- Unexpected technological updates (e.g., deprecation of certain libraries or APIs used in Flask or SQLAlchemy) that may require the team to allocate additional time for compatibility updates.
- -- Security vulnerabilities discovered in third-party libraries or tools used in the project could lead to delays for remediation.
+   - Delays in the availability of key personnel, which could affect the project timeline.
+   - Unexpected technological updates (e.g., deprecation of certain libraries or APIs used in Flask or SQLAlchemy) that may require the team to allocate additional time for compatibility updates.
+   - Security vulnerabilities discovered in third-party libraries or tools used in the project could lead to delays for remediation.
 
 - Policy and Regulation:
 The software must adhere to all internal banking policies and external regulatory frameworks, particularly those related to cybersecurity, data protection, and financial operations. Regulatory compliance is critical, and failure to meet these obligations can result in significant legal and financial repercussions for the organization. This limits the development team’s ability to use certain tools or design alternatives that might compromise data security or violate regulations.
